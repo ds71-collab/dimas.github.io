@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dimas Satria — CV Teknik Komputer dan Jaringan</title>
+<style>
+:root{
+  --bg:#fff6dc; --ink:#111; --yel:#ffd93d; --pink:#ff6b9d; --blue:#4d9fff; --green:#5be37d; --white:#fff;
+  --font:'Trebuchet MS','Segoe UI',system-ui,sans-serif;
+  --mono:Consolas,'Courier New',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;
+  background-image:radial-gradient(#11111122 1.5px,transparent 1.5px);background-size:22px 22px}
+.wrap{width:min(1100px,92%);margin-inline:auto}
+h1,h2,h3{line-height:1.1;font-weight:900}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+
+/* NAV */
+nav{position:sticky;top:0;z-index:30;background:var(--yel);border-bottom:4px solid var(--ink)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.logo{font-weight:900;font-size:1.25rem;text-decoration:none;color:var(--ink);background:var(--white);border:3px solid var(--ink);padding:2px 12px;box-shadow:4px 4px 0 var(--ink);transform:rotate(-2deg);transition:.2s}
+.logo:hover{transform:rotate(2deg) scale(1.05)}
+nav ul{display:flex;gap:8px;list-style:none;flex-wrap:wrap}
+nav ul a{display:block;text-decoration:none;color:var(--ink);font-weight:700;font-size:.9rem;padding:5px 14px;border:3px solid var(--ink);background:var(--white);box-shadow:3px 3px 0 var(--ink);transition:.15s}
+nav ul a:hover{background:var(--pink);transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
+
+/* HERO */
+.hero{padding:60px 0 30px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--green);border:3px solid var(--ink);padding:4px 14px;font-weight:800;box-shadow:4px 4px 0 var(--ink);transform:rotate(-2deg);margin-bottom:20px;animation:wiggle 3s ease-in-out infinite}
+@keyframes wiggle{50%{transform:rotate(2deg) translateY(-3px)}}
+h1{font-size:clamp(3rem,9vw,6.2rem);letter-spacing:-.03em;text-transform:uppercase}
+h1 span{display:inline-block;background:var(--yel);border:4px solid var(--ink);padding:0 14px;box-shadow:8px 8px 0 var(--ink);animation:pop .8s cubic-bezier(.3,1.6,.5,1) both}
+h1 span+span{background:var(--pink);margin-top:14px;animation-delay:.2s}
+@keyframes pop{from{transform:scale(0) rotate(-12deg);opacity:0}}
+.typed{margin:28px 0 14px;font-family:var(--mono);font-weight:700;font-size:clamp(1rem,2.4vw,1.35rem)}
+.typed span{display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:bottom;border-right:4px solid var(--ink);width:0;animation:type 5s steps(32) .6s infinite alternate,caret .6s step-end infinite}
+@keyframes type{to{width:32ch}}
+@keyframes caret{50%{border-color:transparent}}
+.lead{max-width:54ch;font-size:1.05rem}
+.cta{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;color:var(--ink);font-weight:800;padding:12px 26px;border:3px solid var(--ink);background:var(--blue);box-shadow:6px 6px 0 var(--ink);transition:.15s}
+.btn.alt{background:var(--white)}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}
+.btn:active{transform:translate(4px,4px);box-shadow:2px 2px 0 var(--ink)}
+
+/* KARTU PROFIL */
+.id{position:relative;background:var(--white);border:4px solid var(--ink);box-shadow:10px 10px 0 var(--ink);padding:22px;transform:rotate(3deg);animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{50%{transform:rotate(1deg) translateY(-12px)}}
+.id .pic{position:relative;height:230px;overflow:hidden;background:var(--blue);border:3px solid var(--ink);display:grid;place-items:center;font-size:4.5rem;font-weight:900;color:var(--white);text-shadow:4px 4px 0 var(--ink);background-image:repeating-linear-gradient(45deg,transparent 0 14px,#ffffff22 14px 28px);animation:stripe 2s linear infinite;background-size:40px 40px}
+.id .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@keyframes stripe{to{background-position:40px 0}}
+.id h3{margin-top:14px;font-size:1.3rem}
+.id p{font-family:var(--mono);font-size:.82rem}
+.id .led{display:flex;gap:8px;margin-top:12px}
+.id .led i{width:14px;height:14px;border:2px solid var(--ink);border-radius:50%;background:var(--green);animation:led 1.2s infinite}
+.id .led i:nth-child(2){background:var(--yel);animation-delay:.3s}
+.id .led i:nth-child(3){background:var(--pink);animation-delay:.6s}
+@keyframes led{50%{opacity:.2}}
+.badge{position:absolute;z-index:2;right:-26px;top:-30px;width:92px;height:92px;display:grid;place-items:center;background:var(--pink);border:3px solid var(--ink);font-weight:900;font-size:.8rem;text-align:center;line-height:1.1;clip-path:polygon(50% 0,61% 15%,79% 9%,82% 28%,100% 35%,89% 50%,100% 65%,82% 72%,79% 91%,61% 85%,50% 100%,39% 85%,21% 91%,18% 72%,0 65%,11% 50%,0 35%,18% 28%,21% 9%,39% 15%);animation:spin 9s linear infinite}
+.badge b{animation:spin 9s linear infinite reverse;display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* MARQUEE */
+.marquee{margin-top:56px;background:var(--ink);color:var(--yel);border-block:4px solid var(--ink);overflow:hidden;transform:rotate(1.2deg)}
+.marquee div{display:flex;gap:40px;width:max-content;padding:13px 0;font-weight:900;font-size:1.2rem;text-transform:uppercase;animation:slide 26s linear infinite}
+.marquee div span::after{content:" ✦";color:var(--pink);margin-left:40px}
+.marquee:hover div{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* SECTION */
+section{padding:80px 0 6px}
+.sec-head{margin-bottom:32px}
+.sec-head h2{display:inline-block;font-size:clamp(1.8rem,4.6vw,2.8rem);background:var(--white);border:4px solid var(--ink);padding:4px 18px;box-shadow:7px 7px 0 var(--ink);transform:rotate(-1deg)}
+.sec-head p{margin-top:16px;max-width:50ch;font-weight:500}
+.box{background:var(--white);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:24px}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}
+.about p+p{margin-top:12px}
+.facts{display:grid;gap:10px}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:8px 12px;border:3px solid var(--ink);background:var(--bg);font-size:.93rem}
+.facts div:nth-child(odd){background:#e3f0ff}
+.facts b{text-align:right}
+
+/* SKILL */
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.sk{background:var(--white);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:16px 18px;transition:.2s}
+.sk:hover{transform:translate(-3px,-3px) rotate(-.6deg);box-shadow:10px 10px 0 var(--ink)}
+.sk header{display:flex;justify-content:space-between;font-weight:800;margin-bottom:10px;gap:8px}
+.meter{height:20px;border:3px solid var(--ink);background:var(--bg);overflow:hidden}
+.meter i{display:block;height:100%;width:var(--v);background:repeating-linear-gradient(-45deg,var(--green) 0 10px,#35c95a 10px 20px);background-size:28px 28px;animation:fill 1.6s cubic-bezier(.2,.8,.2,1) both,stripe2 1s linear infinite}
+.sk:nth-child(3n+2) .meter i{background:repeating-linear-gradient(-45deg,var(--pink) 0 10px,#ff4f8b 10px 20px)}
+.sk:nth-child(3n) .meter i{background:repeating-linear-gradient(-45deg,var(--blue) 0 10px,#2f86f0 10px 20px)}
+@keyframes fill{from{width:0}}
+@keyframes stripe2{to{background-position:28px 0}}
+@supports (animation-timeline:view()){
+  .meter i{animation:fill 1s linear both,stripe2 1s linear infinite;animation-timeline:view(),auto;animation-range:entry 10% cover 40%,normal}
+}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.col{border:4px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:22px;transition:.2s}
+.col:nth-child(1){background:#ffe98a}.col:nth-child(2){background:#ffc1d8}.col:nth-child(3){background:#b8d8ff}
+.col:hover{transform:translateY(-8px) rotate(1deg)}
+.col h3{margin-bottom:10px;font-size:1.25rem}
+.col ul{list-style:none}
+.col li{padding:4px 0 4px 26px;position:relative;font-weight:500}
+.col li::before{content:"▶";position:absolute;left:0;font-size:.8rem;top:7px}
+
+/* TIMELINE */
+.tl{display:grid;gap:22px;position:relative;padding-left:40px}
+.tl::before{content:"";position:absolute;left:12px;top:0;bottom:0;border-left:5px dashed var(--ink)}
+.tl article{position:relative;background:var(--white);border:4px solid var(--ink);box-shadow:7px 7px 0 var(--ink);padding:20px 22px}
+.tl article::before{content:"";position:absolute;left:-41px;top:24px;width:22px;height:22px;background:var(--pink);border:4px solid var(--ink);animation:spin 6s linear infinite}
+.tl time{display:inline-block;background:var(--yel);border:2px solid var(--ink);padding:0 10px;font-family:var(--mono);font-weight:700;font-size:.85rem}
+.tl h3{margin:8px 0 4px;font-size:1.2rem}
+
+/* PROYEK */
+.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pj{background:var(--white);border:4px solid var(--ink);box-shadow:8px 8px 0 var(--ink);padding:0;overflow:hidden;transition:.2s}
+.pj:hover{transform:rotate(-1.5deg) translateY(-6px)}
+.pj .top{padding:10px 20px;border-bottom:4px solid var(--ink);font-family:var(--mono);font-weight:700;font-size:.85rem;background:var(--blue)}
+.pj:nth-child(2) .top{background:var(--green)}.pj:nth-child(3) .top{background:var(--pink)}
+.pj .in{padding:20px}
+.pj h3{font-size:1.2rem;margin-bottom:8px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.chips span{border:2px solid var(--ink);background:var(--yel);padding:0 10px;font-size:.8rem;font-weight:800}
+
+.cert{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cert div{background:var(--white);border:4px dashed var(--ink);padding:20px;text-align:center;transition:.2s}
+.cert div:hover{background:var(--yel);border-style:solid;transform:scale(1.04) rotate(-1deg)}
+.cert b{display:block;font-size:1.1rem}
+
+/* KONTAK */
+.contact{margin-top:90px;background:var(--pink);border-top:5px solid var(--ink);padding:60px 0 30px}
+.contact h2{font-size:clamp(2rem,5.5vw,3.6rem);max-width:15ch;margin-bottom:26px;text-transform:uppercase}
+.cl{display:flex;gap:14px;flex-wrap:wrap}
+.cl a{background:var(--white);color:var(--ink);text-decoration:none;font-weight:800;padding:12px 22px;border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);transition:.15s}
+.cl a:hover{background:var(--yel);transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--ink)}
+.contact small{display:block;margin-top:40px;font-weight:700}
+
+@media(max-width:900px){
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .skills,.cols,.proj,.cert{grid-template-columns:1fr}
+  .id{max-width:300px;margin:20px auto 0}
+  nav ul a{font-size:.8rem;padding:4px 9px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .typed span{width:auto;border:0}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Dimas.Satria</a>
+    <ul>
+      <li><a href="#tentang">Tentang</a></li>
+      <li><a href="#keahlian">Keahlian</a></li>
+      <li><a href="#pendidikan">Pendidikan</a></li>
+      <li><a href="#proyek">Proyek</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="tag">Siswa TKJ · Siap PKL</div>
+      <h1><span>Dimas</span><br><span>Satria</span></h1>
+      <p class="typed"><span>&gt; Network &amp; System Technician_</span></p>
+      <p class="lead">Siswa Teknik Komputer dan Jaringan yang suka membangun jaringan, mengonfigurasi server, dan membereskan masalah koneksi sampai semua perangkat kembali online.</p>
+      <div class="cta">
+        <a class="btn" href="#proyek">Lihat Proyek</a>
+        <a class="btn alt" href="#kontak">Hubungi Saya</a>
+      </div>
+    </div>
+
+    <div class="id">
+      <div class="badge"><b>OPEN<br>TO<br>PKL</b></div>
+      <div class="pic">DS<img src="profile-dimas.jpeg" alt="Foto Dimas Satria" onerror="this.style.display='none'"></div>
+      <h3>Dimas Satria</h3>
+      <p>ROLE: TKJ Student<br>SKILL: Mikrotik · Linux · LAN</p>
+      <div class="led"><i></i><i></i><i></i></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div>
+      <span>Mikrotik</span><span>Cisco Packet Tracer</span><span>Debian Server</span><span>Subnetting</span><span>VLAN</span><span>Wireshark</span><span>DNS &amp; DHCP</span><span>Fiber Optik</span><span>Crimping UTP</span><span>Firewall</span>
+      <span>Mikrotik</span><span>Cisco Packet Tracer</span><span>Debian Server</span><span>Subnetting</span><span>VLAN</span><span>Wireshark</span><span>DNS &amp; DHCP</span><span>Fiber Optik</span><span>Crimping UTP</span><span>Firewall</span>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section id="tentang">
+    <div class="sec-head"><h2>Tentang Saya</h2><p>Jaringan yang rapi dimulai dari kabel yang rapi dan konfigurasi yang teliti.</p></div>
+    <div class="about">
+      <div class="box">
+        <p>Halo, saya Dimas Satria, siswa jurusan Teknik Komputer dan Jaringan (TKJ). Saya terbiasa praktik langsung mulai dari merakit PC, menginstal sistem operasi, sampai mengonfigurasi router dan server.</p>
+        <p>Saya disiplin, teliti, dan tenang saat melakukan troubleshooting. Saya juga senang bekerja dalam tim. Cita-cita saya menjadi network administrator yang handal dan bisa mengelola infrastruktur jaringan skala besar.</p>
+      </div>
+      <div class="box facts">
+        <div><span>Jurusan</span><b>Teknik Komputer &amp; Jaringan</b></div>
+        <div><span>Kelas</span><b>XI TKJ</b></div>
+        <div><span>Minat</span><b>Jaringan &amp; Keamanan</b></div>
+        <div><span>Bahasa</span><b>Indonesia, Inggris dasar</b></div>
+        <div><span>Status</span><b>Mencari tempat PKL</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="keahlian">
+    <div class="sec-head"><h2>Keahlian TKJ</h2><p>Tingkat penguasaan berdasarkan praktik di sekolah dan latihan mandiri.</p></div>
+    <div class="skills">
+      <div class="sk"><header>Konfigurasi Mikrotik <span>90%</span></header><div class="meter"><i style="--v:90%"></i></div></div>
+      <div class="sk"><header>Subnetting &amp; IP Addressing <span>88%</span></header><div class="meter"><i style="--v:88%"></i></div></div>
+      <div class="sk"><header>Cisco Packet Tracer <span>85%</span></header><div class="meter"><i style="--v:85%"></i></div></div>
+      <div class="sk"><header>Administrasi Linux Debian <span>82%</span></header><div class="meter"><i style="--v:82%"></i></div></div>
+      <div class="sk"><header>Troubleshooting Jaringan <span>87%</span></header><div class="meter"><i style="--v:87%"></i></div></div>
+      <div class="sk"><header>Perakitan &amp; Perawatan PC <span>93%</span></header><div class="meter"><i style="--v:93%"></i></div></div>
+      <div class="sk"><header>Kabel UTP &amp; Fiber Optik <span>84%</span></header><div class="meter"><i style="--v:84%"></i></div></div>
+      <div class="sk"><header>Keamanan Jaringan Dasar <span>76%</span></header><div class="meter"><i style="--v:76%"></i></div></div>
+    </div>
+
+    <div class="cols">
+      <div class="col"><h3>Jaringan</h3><ul><li>VLAN &amp; routing statis/dinamis</li><li>DHCP, DNS, NAT, firewall</li><li>Hotspot &amp; manajemen bandwidth</li></ul></div>
+      <div class="col"><h3>Sistem &amp; Server</h3><ul><li>Debian &amp; Windows Server</li><li>Web, FTP, dan mail server</li><li>Virtualisasi (VirtualBox/VMware)</li></ul></div>
+      <div class="col"><h3>Perangkat Keras</h3><ul><li>Merakit &amp; upgrade komputer</li><li>Crimping kabel straight &amp; cross</li><li>Instalasi access point &amp; CCTV dasar</li></ul></div>
+    </div>
+  </section>
+
+  <section id="pendidikan">
+    <div class="sec-head"><h2>Pendidikan &amp; Pengalaman</h2><p>Perjalanan belajar dari dasar komputer sampai konfigurasi jaringan.</p></div>
+    <div class="tl">
+      <article><time>2025 – Sekarang</time><h3>SMK Jurusan Teknik Komputer dan Jaringan</h3><p>Kelas XI. Mempelajari administrasi infrastruktur jaringan, administrasi sistem jaringan, dan teknologi layanan jaringan.</p></article>
+      <article><time>2025</time><h3>Praktik Laboratorium Jaringan</h3><p>Merancang topologi, mengatur alamat IP, dan menguji konektivitas antar perangkat di laboratorium sekolah.</p></article>
+      <article><time>2024 – 2025</time><h3>SMK Kelas X</h3><p>Dasar-dasar TKJ: pengenalan perangkat keras, sistem operasi, dan jaringan komputer.</p></article>
+    </div>
+  </section>
+
+  <section id="proyek">
+    <div class="sec-head"><h2>Proyek &amp; Praktik</h2><p>Beberapa hasil kerja yang pernah saya selesaikan.</p></div>
+    <div class="proj">
+      <div class="pj"><div class="top">~/lan-lab</div><div class="in"><h3>Jaringan LAN Laboratorium</h3><p>Membangun jaringan lokal 20 PC dengan topologi star, switch terkelola, dan pembagian VLAN per kelompok.</p><div class="chips"><span>VLAN</span><span>Switch</span><span>UTP</span></div></div></div>
+      <div class="pj"><div class="top">~/mikrotik-hotspot</div><div class="in"><h3>Router Mikrotik Hotspot</h3><p>Mengatur DHCP, NAT, hotspot login, dan limit bandwidth agar pemakaian internet merata.</p><div class="chips"><span>Mikrotik</span><span>Hotspot</span><span>Queue</span></div></div></div>
+      <div class="pj"><div class="top">~/web-server</div><div class="in"><h3>Web Server Debian</h3><p>Memasang Apache, DNS, dan FTP di Debian sehingga situs dapat diakses lewat nama domain lokal.</p><div class="chips"><span>Debian</span><span>Apache</span><span>DNS</span></div></div></div>
+    </div>
+  </section>
+
+  <section id="sertifikat">
+    <div class="sec-head"><h2>Sertifikat &amp; Pelatihan</h2><p>Bukti belajar yang terus bertambah.</p></div>
+    <div class="cert">
+      <div><b>Dasar Jaringan Komputer</b>Pelatihan sekolah</div>
+      <div><b>MikroTik Basic</b>Pelatihan mandiri</div>
+      <div><b>Cisco Networking Basics</b>Kursus daring</div>
+    </div>
+  </section>
+</main>
+
+<footer class="contact" id="kontak">
+  <div class="wrap">
+    <h2>Yuk terhubung &amp; bangun jaringan bareng!</h2>
+    <div class="cl">
+      <a href="mailto:dimas.satria@email.com">dimas.satria@email.com</a>
+      <a href="https://wa.me/6281234567890">WhatsApp 0812-3456-7890</a>
+      <a href="#top">Kembali ke atas ↑</a>
+    </div>
+    <small>© 2026 Dimas Satria — CV Teknik Komputer dan Jaringan</small>
+  </div>
+</footer>
+
+</body>
+</html>
